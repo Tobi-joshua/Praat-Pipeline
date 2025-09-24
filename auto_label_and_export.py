@@ -71,7 +71,6 @@ SR = None
 DEFAULT_TONE_FOR_NO_PITCH = 2
 # ---------------------------
 
-
 # ---------------------------
 # SUGGESTED BASE LABELS (Sentences 1..15)
 # This mapping is taken from your "Partie II" example for Sentences 1..15.
@@ -297,7 +296,7 @@ def process_sentence_folder(folder_path, sentence_idx=None, auto_mode=False, ver
 
     y, sr = load_audio(wav_path)
     total_dur = len(y) / float(sr)
-    intervals = split_nonsilent(y, sr)  # list of (start_s, end_s)
+    intervals = split_nonsilent(y, sr) 
     if verbose:
         print(f"  detected {len(intervals)} chunks (non-silent intervals)")
 
@@ -389,6 +388,7 @@ def process_sentence_folder(folder_path, sentence_idx=None, auto_mode=False, ver
     if verbose:
         print(f"[OK] Wrote TextGrid: {tg_path}")
         print(f"[OK] Exported labeled WAVs into: {out_dir}")
+
 
 
 # ---------------------------

@@ -80,7 +80,7 @@ def parse_label_into_syllables(label):
     matches = pattern.findall(label)
     if not matches:
         return None
-    # filter out matches that are empty (shouldn't happen) and ensure coverage
+
     parsed = []
     total_matched_len = 0
     for syl, tone in matches:
@@ -115,10 +115,9 @@ def make_arpabet_filename_from_parts(parts, mapping):
     syllable_strings = []
     for orth, tone in parts:
         orth_lc = orth.lower()
-        tone_digit = tone if (tone and tone in ["1","2","3"]) else "2"  # default neutral 2
+        tone_digit = tone if (tone and tone in ["1","2","3"]) else "2"  
         if orth_lc not in mapping:
             unmapped.append(orth)
-            # produce a fallback representation preserving orthography + tone
             safe_syl = f"{orth_lc.upper()}{tone_digit}"
             syllable_strings.append(safe_syl)
         else:
@@ -140,9 +139,9 @@ def safe_write_wav_copy(src_wav_path, dst_wav_path):
     try:
         shutil.copy2(src_wav_path, dst_wav_path)
     except Exception:
-        # fallback to read/write (ensures consistent format)
         data, sr = sf.read(src_wav_path)
         sf.write(dst_wav_path, data, sr, subtype="PCM_16")
+
 
 def process_one_sentence(sentence_folder, mapping, out_base="arpabet_db", verbose=True):
     """

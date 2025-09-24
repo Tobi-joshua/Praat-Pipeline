@@ -32,7 +32,7 @@ syllables/
 │ ├─ Sentence1.wav
 │ ├─ Sentence1.TextGrid
 │ ├─ extracted_labels/ # Chunked + original labels
-│ └─ arpabet_db/ # Chunked + ARPABET names ✅
+│ └─ arpabet_db/ # Chunked + ARPABET names 
 │ └─ manifest.csv
 ├─ sentence2/
 │ └─ ...
@@ -46,7 +46,7 @@ syllables/
 Clone the repository and set up a virtual environment:
 
 ```bash
-git clone https://github.com/yourusername/PraatProject.git
+git clone https://github.com/Tobi-joshua/Praat-Pipeline.git
 cd PraatProject
 ```
 python3 -m venv .venv
