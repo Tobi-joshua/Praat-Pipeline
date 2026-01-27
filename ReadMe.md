@@ -16,24 +16,25 @@ transcriptions for use in training, linguistic analysis, or speech technology ap
 ## Project Structure 🗂️
 
 PraatProject/
-├─ auto_label_and_export.py      # Main script: chunk, label, and export audio
-├─ map_to_arpabet.py             # Converts labels to ARPABET phonemes
-├─ arpabet_map.json              # Custom phoneme mapping file
-├─ requirements.txt              # Python dependencies
-└─ README.md                     # Documentation
+├─ auto_label_and_export.py      📝  # Main script: chunk, label, and export audio
+├─ map_to_arpabet.py             🔤  # Converts labels to ARPABET phonemes
+├─ arpabet_map.json              📄  # Custom phoneme mapping file
+├─ requirements.txt              📦  # Python dependencies
+└─ README.md                     📘  # Documentation
 
 Processed datasets follow this structure:
 
 syllables/
 ├─ sentence1/
-│  ├─ Sentence1.wav
-│  ├─ Sentence1.TextGrid
-│  ├─ extracted_labels/          # Chunked audio with original labels
-│  ├─ arpabet_db/                # Chunked audio with ARPABET labels
-│  └─ manifest.csv
+│  ├─ Sentence1.wav              🎵
+│  ├─ Sentence1.TextGrid         🗂️
+│  ├─ extracted_labels/          🏷️  # Chunked audio with original labels
+│  ├─ arpabet_db/                🔡  # Chunked audio with ARPABET labels
+│  └─ manifest.csv               📊
 ├─ sentence2/
 │  └─ ...
 └─ ...
+
 
 ## Installation 🧩
 
