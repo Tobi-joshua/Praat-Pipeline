@@ -1,19 +1,19 @@
-# PraatProject – Automated Speech Chunking, Labeling & ARPABET Conversion
+# PraatProject – Automated Speech Chunking, Labeling & ARPABET Conversion 🎧
 
 PraatProject is a pipeline for automating speech analysis workflows using Praat and Python.  
 It processes raw audio files into syllable-level labeled datasets with ARPABET phoneme
 transcriptions for use in training, linguistic analysis, or speech technology applications.
 
-## Features
+## Features ⚙️
 
 - Automatic syllable segmentation from audio recordings using Praat TextGrids
 - Manual or automatic syllable labeling
 - Optional tone detection (high/low)
-- ARPABET conversion from custom label mappings
-- Manifest CSV export for machine learning or corpus building
-- Support for large datasets with nested folder structures
+- ARPABET conversion from custom label mappings 🔤
+- Manifest CSV export for machine learning or corpus building 📄
+- Support for large datasets with nested folder structures 📁
 
-## Project Structure
+## Project Structure 🗂️
 
 PraatProject/
 ├─ auto_label_and_export.py      # Main script: chunk, label, and export audio
@@ -35,7 +35,7 @@ syllables/
 │  └─ ...
 └─ ...
 
-## Installation
+## Installation 🧩
 
 Clone the repository and create a virtual environment:
 
@@ -50,7 +50,7 @@ pip install -r requirements.txt
 Praat must also be installed separately:
 https://www.fon.hum.uva.nl/praat/
 
-## Usage
+## Usage ▶️
 
 ### Automatic chunking and labeling
 
@@ -64,13 +64,13 @@ For each sentence, two folders are created:
 - extracted_labels/ – audio chunks with original labels
 - arpabet_db/ – audio chunks after ARPABET mapping
 
-### Fully automatic mode
+### Fully automatic mode 🤖
 
 To run without interactive labeling:
 
 python3 auto_label_and_export.py "/path/to/syllables" --auto
 
-### Convert labels to ARPABET
+### Convert labels to ARPABET 🔠
 
 After chunking is complete, convert labels using the mapping file:
 
@@ -78,7 +78,7 @@ python3 map_to_arpabet.py "/path/to/syllables"
 
 This uses arpabet_map.json and generates a manifest.csv inside each sentence folder.
 
-## ARPABET Mapping
+## ARPABET Mapping 🔎
 
 The file arpabet_map.json defines how syllable labels are mapped to ARPABET phonemes.
 
@@ -92,7 +92,7 @@ Example:
 
 Mappings can be modified or extended before running the conversion script.
 
-## Example Workflow
+## Example Workflow 🧪
 
 # Segment and label syllables
 python3 auto_label_and_export.py "/mnt/c/Users/User/OneDrive/Desktop/syllables"
@@ -103,7 +103,7 @@ python3 map_to_arpabet.py "/mnt/c/Users/User/OneDrive/Desktop/syllables"
 The result is a dataset that is chunked, labeled, phonemically transcribed, and ready for
 machine learning or linguistic analysis.
 
-## Output: Manifest File
+## Output: Manifest File 📊
 
 Each arpabet_db/manifest.csv contains structured metadata:
 
@@ -113,7 +113,7 @@ Each arpabet_db/manifest.csv contains structured metadata:
 | lam_02.wav   | lam   | L-AH1-M |
 | yee_03.wav   | yee   | Y-IY1   |
 
-## Contributing
+## Contributing 🤝
 
 Contributions are welcome. Possible areas include:
 
@@ -123,12 +123,12 @@ Contributions are welcome. Possible areas include:
 
 Submit a pull request or open an issue for proposed changes.
 
-## License
+## License 📜
 
 This project is licensed under the MIT License.
 See the LICENSE file for details.
 
-## Acknowledgments
+## Acknowledgments 🙏
 
 Praat – speech analysis and annotation  
 Librosa – audio processing  
